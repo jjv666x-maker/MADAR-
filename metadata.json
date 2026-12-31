@@ -1,0 +1,7 @@
+{
+  "name": "MADAR — متجر مدار",
+  "description": "منصة تجارة إلكترونية متعددة البائعين تجمع المتاجر المحلية والزبائن مع بوابة التاجر ولوحة تحكم المالك",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
